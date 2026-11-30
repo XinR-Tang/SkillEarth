@@ -34,6 +34,10 @@
   <a href="https://huggingface.co/XinRan-Tang/skillbank-eb"><img src="https://img.shields.io/badge/HuggingFace-skillbank--eb-F9D371" alt="Earth-Bench SkillBank"></a>
 </p>
 
+<p>
+  <b>English</b> &nbsp;|&nbsp; <a href="README_ZH.md">简体中文</a>
+</p>
+
 <sub>✉ Corresponding authors</sub>
 
 </div>
