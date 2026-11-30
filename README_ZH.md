@@ -457,7 +457,3 @@ bash scripts/eval/eb/local_eval_e2e.sh
 ## 🙏 &nbsp; 致谢
 
 我们衷心感谢 [OpenEarthAgent](https://github.com/mbzuai-oryx/OpenEarthAgent) 与 [Earth-Agent](https://github.com/opendatalab/Earth-Agent) 的作者和维护者。他们的开创性工作，以及开放的代码库、基准、数据集与评测资源，支撑了本研究。SkillEarth 建立在 OpenEarth-Bench 与 Earth-Bench 的评测生态之上。
-
----
-
-<sub>本文翻译自本仓库的 <a href="README.md">README.md</a>，原文作者为 Haojun Tang 等，翻译遵循中文技术文档写作规范；若与英文原版存在差异，以英文原版为准。文中的徽章与图标图片来自 shields.io、unpkg（@lobehub/icons-static-svg）与 simpleicons.org，其余图片来自本仓库的 <code>asserts/</code> 目录。</sub>
