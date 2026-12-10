@@ -72,11 +72,11 @@
 
 ## 📢 &nbsp; 最新动态
 
-- **2026-11-17** — 我们的工作被 [遥感与深度学习](https://aitop.news/item/58356?utm_source=chatgpt.com) 报道。📰
+- **2026-11-17** — 我们的工作被 [遥感与深度学习](https://aitop.news/item/58356?utm_source=chatgpt.com) 报道。📰 🎉🎉🎉
 - **2026-11-15** — 技能提取框架即将发布。🔥
 - **2026-11-15** — 推理与评测脚本已上线，可用于复现我们的结果。🚀
 - **2026-11-14** — 我们发布了技能库：[skillbank-oea](https://huggingface.co/XinRan-Tang/skillbank-oea) 与 [skillbank-eb](https://huggingface.co/XinRan-Tang/skillbank-eb)。🎉
-- **2026-11-13** — 我们的工作被 [AI热报](https://mp.weixin.qq.com/s/TQ4Q0vXDDWGv3DupWQ28fA?poc_token=HBE7GmujfNSUualK6ulzSZ8CEbMpF6ft2MP1PvWZ) 报道。📰
+- **2026-11-13** — 我们的工作被 [AI热报](https://mp.weixin.qq.com/s/TQ4Q0vXDDWGv3DupWQ28fA?poc_token=HBE7GmujfNSUualK6ulzSZ8CEbMpF6ft2MP1PvWZ) 报道。📰 🎉🎉🎉
 - **2026-11-11** — 我们的论文 [SkillEarth: Teaching General-Purpose Agents to Act on Earth via Skill Evolution](https://arxiv.org/abs/2611.15481) 已公开。🔥🔥🔥
 
 ## 📦 &nbsp; 已发布的技能库
