@@ -122,6 +122,9 @@
 
 推理时，智能体默认按余弦相似度检索最相关的前 1 个技能。你也可以把这些技能接入自己的执行框架，例如 `Codex` 或 `Claude Code`。
 
+> [!IMPORTANT]
+> 技能库中展示的工具名称与 OpenEarth-Bench 和 Earth-Bench 发布的工具名称保持一致。请提前配置好相应的工具环境。
+
 ## 🧠 &nbsp; 方法
 
 <p align="center">

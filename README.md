@@ -110,6 +110,9 @@ Download our released SkillBanks for direct use or further development.
 
 By default, the agent retrieves the top-1 skill based on cosine similarity during inference. Alternatively, you can integrate these skills into your own harness, such as `Codex` or `Claude Code`.
 
+> [!IMPORTANT]
+> The tool names shown in the SkillBanks match those released with OpenEarth-Bench and Earth-Bench. Please set up the corresponding tool environments in advance.
+
 ## 🧠 &nbsp; Method
 <p align="center">
   <img src="asserts/framework.png" alt="SkillEarth framework" width="100%">
